@@ -3,8 +3,8 @@
 {
   const CONFIG = {
     email: "hello@totoai.example",   // your real email address
-    phone: "+254 700 000 000",       // your real phone number
-    whatsapp: "254700000000",        // WhatsApp number in international format, digits only (no + or spaces)
+    phone: "+254 718 149 200",       // your phone number
+    whatsapp: "254718149200",        // WhatsApp number in international format, digits only (no + or spaces)
     address: "Nairobi, Kenya",       // your office address (also used for the map)
 
     // Social media pages. Leave "" to hide that icon.
